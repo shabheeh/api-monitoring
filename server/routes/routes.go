@@ -9,4 +9,6 @@ func RegisterRoutes(router *gin.Engine) {
             "message": "API Monitoring Server is running",
         })
     })
+
+    RegisterMonitorRoutes(router)
 }
